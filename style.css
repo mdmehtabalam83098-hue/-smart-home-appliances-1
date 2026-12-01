@@ -1,0 +1,193 @@
+
+/* GRAMA ENERGY AI - MAIN DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f6f3;
+    color: #263b32;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #123c32, #21865d);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 0 0 22px 22px;
+}
+
+header h1 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+header select {
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+    color: #123c32;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    padding: 15px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    background: #d9f3e3;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.welcome h2 {
+    color: #176b46;
+    margin-bottom: 8px;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 16px 0;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.card h2 {
+    color: #176b46;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin: 10px 0;
+}
+
+/* FORM ELEMENTS */
+
+label {
+    display: block;
+    margin-top: 13px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd9d0;
+    border-radius: 9px;
+    font-size: 16px;
+    background: #fbfdfb;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #279a68;
+    border-color: #279a68;
+}
+
+/* BUTTONS */
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #168253;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:hover {
+    background: #106840;
+}
+
+/* ENERGY RESULTS */
+
+#daily, #monthly, #bill {
+    color: #168253;
+    font-size: 19px;
+}
+
+/* APPLIANCE LIST */
+
+#applianceList {
+    padding-left: 20px;
+}
+
+#applianceList li {
+    background: #eff8f1;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* AI ASSISTANT */
+
+#advice {
+    background: #edf7f0;
+    padding: 14px;
+    border-radius: 10px;
+    min-height: 50px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #123c32;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .card h2 {
+        font-size: 18px;
+    }
+      }
+  
